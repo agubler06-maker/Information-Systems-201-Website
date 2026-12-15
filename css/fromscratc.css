@@ -1,0 +1,111 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 28px 16px;
+  background-color: beige;
+  color: rgb(9, 52, 25);
+  font-family: "Times New Roman", Times, serif;
+  font-style: oblique;
+  text-align: center;
+}
+
+.page-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h1,
+h2 {
+  margin: 0 0 20px;
+}
+
+.page-buttons {
+  margin: 0 0 28px;
+  text-align: left;
+}
+
+.button-link {
+  display: inline-block;
+  margin: 6px 8px 6px 0;
+  padding: 10px 16px;
+  border: 2px solid darkgreen;
+  border-radius: 6px;
+  background-color: rgb(176, 86, 86);
+  color: white;
+  text-decoration: none;
+}
+
+.button-link:hover,
+.button-link:focus {
+  background-color: darkgreen;
+  color: white;
+}
+
+.image-gallery,
+.ordered-list,
+.video-section,
+.tableau-section {
+  margin: 24px auto;
+  padding: 20px;
+  border: 2px solid rgba(9, 52, 25, 0.45);
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.45);
+}
+
+.tahiti-image,
+.utah-image {
+  display: block;
+  width: auto;
+  max-width: min(100%, 500px);
+  height: auto;
+  margin: 0 auto 20px;
+  border: 2px solid darkgreen;
+  border-radius: 8px;
+}
+
+.tahiti-image:last-child,
+.utah-image:last-child {
+  margin-bottom: 0;
+}
+
+.ordered-list {
+  color: brown;
+  text-align: center;
+}
+
+.ordered-list ol {
+  display: inline-block;
+  margin: 0 auto;
+  padding-left: 28px;
+  text-align: left;
+}
+
+.ordered-list li {
+  margin: 8px 0;
+}
+
+.video-container iframe {
+  display: block;
+  width: min(100%, 560px);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin: 0 auto;
+  border: 2px solid darkgreen;
+  border-radius: 8px;
+}
+
+.tableauPlaceholder {
+  width: 100%;
+  min-height: 350px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 2px solid darkgreen;
+  border-radius: 8px;
+}
+
+.tableauViz {
+  display: block;
+}
